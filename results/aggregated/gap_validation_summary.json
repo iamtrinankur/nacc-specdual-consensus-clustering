@@ -1,0 +1,142 @@
+{
+  "clean_summary": [
+    {
+      "method": "NACC_G6_Pareto",
+      "mean_ari": 0.5972482216458265,
+      "ref_mean_ari": 0.4442541165562907,
+      "delta_ari": 0.15299410508953584,
+      "p_wilcoxon_ari": 0.2368865900245526,
+      "mean_nmi": 0.6484724188055189,
+      "delta_nmi": 0.17455028546147255,
+      "p_wilcoxon_nmi": 0.10635716841045748,
+      "mean_runtime_sec": 1.0504985299997618,
+      "per_dataset_delta_ari": {
+        "wdbc": -0.1536,
+        "leukemia": -0.094,
+        "srbct": -0.0391,
+        "synth_sparse_highdim": 0.9342,
+        "synth_batch_shift": 0.2798,
+        "synth_hetero_reliability": -0.0093
+      }
+    },
+    {
+      "method": "NACC_G5_BatchDeconfound",
+      "mean_ari": 0.584323677040629,
+      "ref_mean_ari": 0.4442541165562907,
+      "delta_ari": 0.14006956048433833,
+      "p_wilcoxon_ari": 0.039359508888249725,
+      "mean_nmi": 0.5909280649854796,
+      "delta_nmi": 0.1170059316414334,
+      "p_wilcoxon_nmi": 0.039359508888249725,
+      "mean_runtime_sec": 2.0575157366667556,
+      "per_dataset_delta_ari": {
+        "wdbc": 0.0,
+        "leukemia": 0.0,
+        "srbct": 0.0,
+        "synth_sparse_highdim": 0.0,
+        "synth_batch_shift": 0.8404,
+        "synth_hetero_reliability": 0.0
+      }
+    },
+    {
+      "method": "NACC_G4_AdaptiveOutlier",
+      "mean_ari": 0.41759659176942926,
+      "ref_mean_ari": 0.4442541165562907,
+      "delta_ari": -0.026657524786861404,
+      "p_wilcoxon_ari": 0.08428387967828298,
+      "mean_nmi": 0.4635910880524396,
+      "delta_nmi": -0.010331045291606649,
+      "p_wilcoxon_nmi": 0.24549352944751968,
+      "mean_runtime_sec": 1.9409822633335352,
+      "per_dataset_delta_ari": {
+        "wdbc": -0.0711,
+        "leukemia": -0.0945,
+        "srbct": 0.0,
+        "synth_sparse_highdim": 0.0056,
+        "synth_batch_shift": 0.0,
+        "synth_hetero_reliability": 0.0
+      }
+    }
+  ],
+  "stress_outliers": {
+    "delta_ari": 0.3328780903412343,
+    "p_wilcoxon": 3.126388037344441e-12,
+    "g4_mean_ari": 0.3747409441439847,
+    "ref_mean_ari": 0.04186285380275037
+  },
+  "stress_batch": {
+    "delta_ari": 0.006856024835351572,
+    "p_wilcoxon": 1.0,
+    "g5_mean_ari": 0.2540672065571047,
+    "ref_mean_ari": 0.24721118172175313
+  },
+  "bootstrap_fp_summary": {
+    "srbct": {
+      "spread": 0.07360748241925186,
+      "mean_ci95_width": 0.15240457494746562,
+      "sig_pairs": [],
+      "runtime_sec": 17.661418400000912
+    },
+    "synth_hetero_reliability": {
+      "spread": 0.1198894860931925,
+      "mean_ci95_width": 0.06571938708585257,
+      "sig_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "runtime_sec": 16.40163229999962
+    },
+    "leukemia": {
+      "spread": 0.35707828255566687,
+      "mean_ci95_width": 0.13223052943655156,
+      "sig_pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "runtime_sec": 20.96787790000053
+    },
+    "wdbc": {
+      "spread": 0.09423120228774629,
+      "mean_ci95_width": 0.04762376040278854,
+      "sig_pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "runtime_sec": 22.903348699999697
+    },
+    "lung": {
+      "spread": 0.3737525525623307,
+      "mean_ci95_width": 0.11023954097014091,
+      "sig_pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "runtime_sec": 69.02536230000078
+    }
+  },
+  "elapsed_sec": 116.54049190000114
+}

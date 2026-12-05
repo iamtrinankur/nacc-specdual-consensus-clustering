@@ -1,0 +1,16 @@
+{
+  "clean_heldout_trigger_counts": {
+    "V6_default": 50,
+    "G6": 15,
+    "G5": 5,
+    "G4": 5
+  },
+  "clean_heldout_any_extension_rate": 0.3333333333333333,
+  "clean_heldout_g4_false_trigger_rate": 0.06666666666666667,
+  "clean_heldout_g5_false_trigger_rate": 0.06666666666666667,
+  "clean_heldout_g6_trigger_rate": 0.2,
+  "stress_outliers_g4_hit_rate": 1.0,
+  "stress_outliers_g4_miss_rate": 0.0,
+  "stress_batch_g5_hit_rate": 0.14814814814814814,
+  "stress_batch_g5_miss_rate": 0.8518518518518519
+}

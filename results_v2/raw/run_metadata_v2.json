@@ -1,0 +1,92 @@
+{
+  "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "sklearn": "1.9.0",
+  "pandas": "3.0.1",
+  "config": {
+    "datasets": [
+      "wdbc",
+      "leukemia",
+      "colon",
+      "srbct",
+      "lung",
+      "synth_sparse_highdim",
+      "synth_batch_shift",
+      "synth_hetero_reliability"
+    ],
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "nacc": {
+      "n_partitions": 24,
+      "pop_size": 8,
+      "n_iters": 6,
+      "lambdas": [
+        0.4,
+        0.25,
+        0.25,
+        0.1
+      ],
+      "alpha_dissim": 0.5
+    },
+    "robustness": {
+      "datasets": [
+        "wdbc",
+        "leukemia",
+        "srbct",
+        "synth_sparse_highdim",
+        "synth_batch_shift",
+        "synth_hetero_reliability"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "perturbation_types": [
+        "additive_noise",
+        "feature_dropout",
+        "sample_resampling",
+        "outliers",
+        "distribution_shift",
+        "batch_effect"
+      ],
+      "levels": [
+        0.0,
+        0.25,
+        0.5,
+        0.75
+      ],
+      "nacc_pop_size": 6,
+      "nacc_n_iters": 4
+    }
+  },
+  "heldout_datasets": [
+    "breast_vantveer",
+    "cns",
+    "dlbcl",
+    "gli",
+    "lymphoma3",
+    "mll",
+    "ovarian",
+    "prostate",
+    "smk",
+    "arcene",
+    "dermatology",
+    "parkinsons",
+    "synth_highdim_tnoise",
+    "synth_imbalanced_omics",
+    "synth_nonlinear_manifold"
+  ],
+  "k_mode": "oracle"
+}

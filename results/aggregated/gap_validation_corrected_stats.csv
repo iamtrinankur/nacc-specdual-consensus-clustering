@@ -1,0 +1,6 @@
+gap_id,method,endpoint,n_datasets,n_runs,delta_ari,p_raw_dataset_level,p_raw_run_level,p_holm_dataset_level_m5,p_holm_run_level_m5
+G6,NACC_G6_Pareto,clean_6ds,6,30,0.1529941050895359,1.0,0.2368865900245526,1.0,0.4737731800491052
+G5,NACC_G5_BatchDeconfound,clean_6ds,6,30,0.14006956048433836,1.0,0.039359508888249725,1.0,0.1574380355529989
+G4+G9,NACC_G4_AdaptiveOutlier,clean_6ds,6,30,-0.026657524786861408,0.5,0.08428387967828298,1.0,0.2528516390348489
+G4+G9,NACC_G4_AdaptiveOutlier,stress_outliers_5ds,5,45,0.3328780903412343,0.0625,3.126388037344441e-12,0.3125,1.5631940186722204e-11
+G5,NACC_G5_BatchDeconfound,stress_batch_effect_5ds,5,45,0.0068560248353515705,1.0,1.0,1.0,1.0

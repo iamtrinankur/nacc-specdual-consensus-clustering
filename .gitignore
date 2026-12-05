@@ -1,0 +1,26 @@
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+.venv/
+venv/
+
+# Raw & processed dataset downloads (reproduced via download_and_prepare*.py)
+data/raw/
+data/processed/
+data_v2/raw/
+data_v2/processed/
+data_v3/raw/
+data_v3/processed/
+
+# Personal/local scratch notes & OS artifacts
+NACC_Recent_Research_Papers_2025_2026.pdf/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

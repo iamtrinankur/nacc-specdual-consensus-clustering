@@ -1,0 +1,10 @@
+gap_or_module,suite,n_datasets,delta_ari,p_raw_ds,p_holm_ds,p_holm_run,verdict
+NACC_Auto,clean_heldout,15,0.07665223979383616,0.14412703481601533,0.7007303073420624,0.008729638918969057,partially_supported
+NACC_G6_Pareto,clean_heldout,15,0.08370230283348587,0.0735939238114404,0.5,0.008640812629756663,partially_supported
+NACC_G5_BatchDeconfound,clean_heldout,15,0.0013195688005276786,0.31731050786291415,0.9519315235887424,0.06778970704937853,partially_supported
+NACC_G4_AdaptiveOutlier,clean_heldout,15,0.10382710297986483,0.1401460614684125,0.7007303073420624,0.0003862055307092812,partially_supported
+NACC_Auto,stress_outliers,6,0.2142546091230543,0.0625,0.5,5.289673468360213e-06,partially_supported
+NACC_G4_AdaptiveOutlier,stress_outliers,6,0.21525314957506234,0.0625,0.5,5.289673468360213e-06,partially_supported
+NACC_Auto,stress_batch,6,0.14034729031817433,0.5,1.0,0.025822287113952333,partially_supported
+NACC_G5_BatchDeconfound,stress_batch,6,-0.0006608549436756348,0.75,1.0,0.32698934959801507,not_supported
+NACC_G7_BootstrapFP,heldout_6ds_bootstrap200,6,0.0,,,,supported

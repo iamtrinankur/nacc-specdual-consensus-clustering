@@ -1,0 +1,5 @@
+gap_id,method,suite,delta_ari,p_value,verdict,notes
+G6,NACC_G6_Pareto,clean_6ds_x_5seeds,0.15299410508953584,0.2368865900245526,partially_supported,Clean 6-ds delta_ARI=+0.1530 (p=0.2369); synth_sparse_highdim delta=+0.9342
+G5,NACC_G5_BatchDeconfound,clean_6ds + batch_effect_5ds,0.14006956048433833,0.039359508888249725,partially_supported,"Clean 6-ds delta_ARI=+0.1401 (synth_batch_shift delta=+0.8404, zero degradation on non-batch); batch_effect stress delta_ARI=+0.0069 (p=1)"
+G4+G9,NACC_G4_AdaptiveOutlier,clean_6ds + outliers_5ds,0.3328780903412343,3.126388037344441e-12,partially_supported,"Outliers stress (5ds x 3lvl x 3seeds) delta_ARI=+0.3329 (p=3.126e-12); Clean 6-ds delta_ARI=-0.0267, Core_frac 0.440->0.496"
+G7,NACC_G7_BootstrapFP,5ds_bootstrap_200,0.0,,supported,Mean 95% CI width=0.1016; statistically separated cluster pairs detected in 4/5 datasets

@@ -1,0 +1,41 @@
+datasets:
+  - wdbc
+  - leukemia
+  - colon
+  - srbct
+  - lung
+  - synth_sparse_highdim
+  - synth_batch_shift
+  - synth_hetero_reliability
+
+# Deterministic 10-seed evaluation protocol
+seeds: [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+
+# Pre-screen variance cap inside heavy GA/PSO search when p > 500 (applied consistently in NACC opt;
+# full raw dimensionality is still standardized and passed to all methods' fit())
+nacc:
+  n_partitions: 24
+  pop_size: 8
+  n_iters: 6
+  lambdas: [0.40, 0.25, 0.25, 0.10]
+  alpha_dissim: 0.50
+
+robustness:
+  datasets:
+    - wdbc
+    - leukemia
+    - srbct
+    - synth_sparse_highdim
+    - synth_batch_shift
+    - synth_hetero_reliability
+  seeds: [42, 43, 44]
+  perturbation_types:
+    - additive_noise
+    - feature_dropout
+    - sample_resampling
+    - outliers
+    - distribution_shift
+    - batch_effect
+  levels: [0.0, 0.25, 0.50, 0.75]
+  nacc_pop_size: 6
+  nacc_n_iters: 4

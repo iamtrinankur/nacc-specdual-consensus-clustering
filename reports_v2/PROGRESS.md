@@ -1,0 +1,7 @@
+# Master Prompt 2 Progress Log
+
+- [x] **Step 0: Preregistration (`reports_v2/prereg.md`)** — Written before any held-out dataset download or evaluation; dataset selection rules, frozen SHA-256 hashes of the 23 original methods, and statistical/multiple-comparison plans locked.
+- [x] **Part A: Statistical Strengthening** — Completed: 15 held-out datasets (`3,450` benchmark runs + `3,456` robustness runs + `6` fingerprints), `n=23` combined statistical/mixed-effects/ablation/power analysis, `verify_results_integrity_v2.py` passed (`reports_v2/part_a_statistical_strengthening.md`).
+- [x] **Part B: Regime Selector (`NACC_Auto`) & Extension Re-Validation** — Completed: dev-only tuning (`0%` false triggers), frozen+hashed in `prereg.md`, held-out clean (`n=15`), held-out stress (`n=6`), unseen stress + `bladderbatch`, updated ledger (`reports_v2/part_b_extensions_revalidation.md`, `reports_v2/improvements_ledger_v2.csv`).
+- [x] **Part C: Other Open Gaps (`C1`–`C4`)** — Literature audit (`gaps_v2/verification_log.md`), implementations + unit tests, dev/held-out validation (`624.5s`, `reports_v2/part_c_open_gaps.md`, `gaps_v2/ranking_v2.md`).
+- [x] **Part D: Integration, Reporting & PDFs** — Appended Appendices B–D & Revised Final Conclusion to `reports/final_report.md`, added `13` verified papers to `literature/` (`74` total), updated `docs/limitations.md` & `README.md`, added `reports_v2/conclusion_v2.md` & `deviations.md`, exported PDFs, verified full test suite & integrity checks.

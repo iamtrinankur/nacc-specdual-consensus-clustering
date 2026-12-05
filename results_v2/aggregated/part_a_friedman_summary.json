@@ -1,0 +1,65 @@
+{
+  "dev": {
+    "split": "dev",
+    "n_datasets": 8,
+    "k_methods": 23,
+    "n_tests_holm": 27,
+    "friedman_ari": {
+      "stat": 42.488995699468795,
+      "p": 0.005451252093151593
+    },
+    "friedman_nmi": {
+      "stat": 26.60204081632646,
+      "p": 0.22673239324719746
+    },
+    "friedman_sil": {
+      "stat": 70.84574269732752,
+      "p": 4.86543675627427e-07
+    },
+    "nemenyi_cd_05": 12.26125361979139,
+    "v6_hybrid_avg_rank_ari": 6.375,
+    "nemenyi_sig_worse_than_v6_hybrid": []
+  },
+  "heldout": {
+    "split": "heldout",
+    "n_datasets": 15,
+    "k_methods": 23,
+    "n_tests_holm": 27,
+    "friedman_ari": {
+      "stat": 26.396905662904867,
+      "p": 0.2350315243049432
+    },
+    "friedman_nmi": {
+      "stat": 22.10314456984029,
+      "p": 0.45374673732080084
+    },
+    "friedman_sil": {
+      "stat": 30.500586048692377,
+      "p": 0.10679646230875096
+    },
+    "nemenyi_cd_05": 8.954353587802155,
+    "v6_hybrid_avg_rank_ari": 12.3,
+    "nemenyi_sig_worse_than_v6_hybrid": []
+  },
+  "combined": {
+    "split": "combined",
+    "n_datasets": 23,
+    "k_methods": 23,
+    "n_tests_holm": 27,
+    "friedman_ari": {
+      "stat": 13.933702625183377,
+      "p": 0.90381548566901
+    },
+    "friedman_nmi": {
+      "stat": 20.395968040406697,
+      "p": 0.5582859767051758
+    },
+    "friedman_sil": {
+      "stat": 58.18789580204996,
+      "p": 4.126097954911689e-05
+    },
+    "nemenyi_cd_05": 7.231292874453423,
+    "v6_hybrid_avg_rank_ari": 10.23913043478261,
+    "nemenyi_sig_worse_than_v6_hybrid": []
+  }
+}

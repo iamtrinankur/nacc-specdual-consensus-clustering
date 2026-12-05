@@ -1,0 +1,20 @@
+dataset,kind,source,license,domain,n_samples,n_features,n_clusters,imbalance_ratio,preprocessing
+lymphoma9,real,OpenML (did=45095) / Alizadeh et al.,Public,Lymphoma 9-subtype gene expression,96,4026,9,23.0,median_imputed; std_scaled_at_load
+mice_protein,real,OpenML (did=40966) / Higuera et al. (2015),Public,Mouse cortex protein expression (8-class),1080,83,8,1.43,dropped_id_cols=1; one_hot_cats=3; median_imputed; std_scaled_at_load
+chemo_taxane,real,OpenML (did=1085),Public,Anthracycline/Taxane breast cancer microarray,159,61359,2,1.48,std_scaled_at_load
+ap_colon_lung,real,OpenML (did=1126) / GEMLeR,Public,Colon vs Lung transcriptomics,412,10935,2,2.27,dropped_id_cols=1; std_scaled_at_load
+ap_ovary_lung,real,OpenML (did=1140) / GEMLeR,Public,Ovary vs Lung transcriptomics,324,10935,2,1.57,dropped_id_cols=1; std_scaled_at_load
+ap_ovary_kidney,real,OpenML (did=1149) / GEMLeR,Public,Ovary vs Kidney transcriptomics,458,10935,2,1.31,dropped_id_cols=1; std_scaled_at_load
+ap_prostate_ovary,real,OpenML (did=1152) / GEMLeR,Public,Prostate vs Ovary transcriptomics,267,10935,2,2.87,dropped_id_cols=1; std_scaled_at_load
+ap_prostate_lung,real,OpenML (did=1155) / GEMLeR,Public,Prostate vs Lung transcriptomics,195,10935,2,1.83,dropped_id_cols=1; std_scaled_at_load
+ap_lung_kidney,real,OpenML (did=1163) / GEMLeR,Public,Lung vs Kidney transcriptomics,386,10935,2,2.06,dropped_id_cols=1; std_scaled_at_load
+ap_breast_prostate,real,OpenML (did=1122) / GEMLeR,Public,Breast vs Prostate transcriptomics,413,10935,2,4.99,dropped_id_cols=1; std_scaled_at_load
+ap_breast_kidney,real,OpenML (did=1158) / GEMLeR,Public,Breast vs Kidney transcriptomics,604,10935,2,1.32,dropped_id_cols=1; std_scaled_at_load
+lung_gse31210,real,OpenML (did=1412) / Okayama et al.,Public,Lung adenocarcinoma GSE31210 biomarkers,226,23,2,5.46,one_hot_cats=2; std_scaled_at_load
+ecoli,real,OpenML (did=39) / UCI E. coli,Public,Protein localization sequences,336,7,8,71.5,std_scaled_at_load
+qsar_biodeg,real,OpenML (did=1494) / Mansouri et al.,Public,Molecular QSAR biodegradability descriptors,1055,41,2,1.96,std_scaled_at_load
+mol_promoters,real,OpenML (did=164) / UCI Promoter DNA,Public,Bacterial DNA promoter nucleotide positions,106,228,2,1.0,dropped_id_cols=1; one_hot_cats=57; std_scaled_at_load
+synth_v3_sparse,synthetic,data_v3/synthetic_v3.py,Generated (MIT/Repo),synth_v3_sparse,220,1200,4,1.75,synthetic_raw; std_scaled_at_load
+synth_v3_heavytail,synthetic,data_v3/synthetic_v3.py,Generated (MIT/Repo),synth_v3_heavytail,210,700,3,1.0,synthetic_raw; std_scaled_at_load
+synth_v3_imbalanced,synthetic,data_v3/synthetic_v3.py,Generated (MIT/Repo),synth_v3_imbalanced,240,500,5,6.0,synthetic_raw; std_scaled_at_load
+synth_v3_nonlinear,synthetic,data_v3/synthetic_v3.py,Generated (MIT/Repo),synth_v3_nonlinear,200,120,3,1.08,synthetic_raw; std_scaled_at_load

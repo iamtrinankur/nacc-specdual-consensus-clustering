@@ -1,0 +1,128 @@
+{
+  "selected_config_id": "C4",
+  "selected_config_params": {
+    "screen_gamma": 0.8,
+    "alpha_dissim": 0.3,
+    "beta_weight": 1.5,
+    "consensus_linkage": "average",
+    "top_spear_cap": 1500
+  },
+  "dev23_oracle_leaderboard": [
+    {
+      "method": "specdual_ec",
+      "ari": 0.3617429235553579
+    },
+    {
+      "method": "specdual_uniform",
+      "ari": 0.35940494280135044
+    },
+    {
+      "method": "specdual_noscreen",
+      "ari": 0.35354538632208937
+    },
+    {
+      "method": "sc3_bulk",
+      "ari": 0.30537174368696646
+    },
+    {
+      "method": "specdual_euconly",
+      "ari": 0.2816434533788288
+    },
+    {
+      "method": "safe_hc",
+      "ari": 0.2708142331550676
+    },
+    {
+      "method": "spectral",
+      "ari": 0.26928107253471933
+    },
+    {
+      "method": "agglomerative",
+      "ari": 0.246874516522766
+    },
+    {
+      "method": "gmm",
+      "ari": 0.2453056052187543
+    },
+    {
+      "method": "monti_cc",
+      "ari": 0.2214932328827088
+    },
+    {
+      "method": "kmeans",
+      "ari": 0.21148542471009396
+    },
+    {
+      "method": "cohirf",
+      "ari": 0.13060526132947994
+    },
+    {
+      "method": "hdbscan",
+      "ari": 0.06696697769747548
+    }
+  ],
+  "dev23_estk_leaderboard": [
+    {
+      "method": "specdual_ec",
+      "ari": 0.359971513753311
+    },
+    {
+      "method": "specdual_noscreen",
+      "ari": 0.3569426314945348
+    },
+    {
+      "method": "specdual_uniform",
+      "ari": 0.3536093384908521
+    },
+    {
+      "method": "spectral",
+      "ari": 0.27637984490271106
+    },
+    {
+      "method": "specdual_euconly",
+      "ari": 0.2674074731003786
+    },
+    {
+      "method": "safe_hc",
+      "ari": 0.2578327695578862
+    },
+    {
+      "method": "agglomerative",
+      "ari": 0.23054769286195193
+    },
+    {
+      "method": "kmeans",
+      "ari": 0.22715099722384402
+    },
+    {
+      "method": "monti_cc",
+      "ari": 0.21400934559539533
+    },
+    {
+      "method": "gmm",
+      "ari": 0.20015103635628725
+    },
+    {
+      "method": "sc3_bulk",
+      "ari": 0.19382123212961871
+    },
+    {
+      "method": "cohirf",
+      "ari": 0.16458456264767968
+    },
+    {
+      "method": "hdbscan",
+      "ari": 0.06696697769747548
+    }
+  ],
+  "median_baseline_oracle_ari": 0.2453056052187543,
+  "specdual_ec_oracle_ari": 0.3617429235553579,
+  "stop_rule_passed": true,
+  "bladderbatch_oracle": {
+    "specdual_ec": 0.2823,
+    "specdual_euconly": 0.2544,
+    "specdual_noscreen": 0.2609,
+    "specdual_uniform": 0.304
+  },
+  "elapsed_sec": 369.7148199999997
+}

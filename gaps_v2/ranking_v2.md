@@ -1,0 +1,20 @@
+# Open Gaps Scoring & Priority Ranking (`gaps_v2/ranking_v2.md`)
+
+**Date:** 2026-12-03  
+**Scope:** Re-scored open gaps evaluated across Parts B and C of Master Prompt 2 (`gaps_v2/verification_log.md`), incorporating held-out empirical verdicts and updated 2025–2026 literature verification. Scale: `1` (low) to `5` (high).
+
+| Rank | Gap ID & Title | Literature Status | Novelty | Feasibility | Tractability | Expected Contribution | Weighted Score | Empirically Verified Verdict & Next Research Step |
+| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| **1** | **`B1/B2`: Label-Free Regime Selector (`NACC_Auto`)** | **Unresolved / Partially Addressed** | `4.5` | `5.0` | `5.0` | `5.0` | **`4.88`** | **`partially_supported`** — Protects clean data (`+0.0767` held-out ARI, `0%` loss on `10` untouched datasets) and achieves `100%` hit rate on outliers (`+0.2143`); remaining bottleneck is multi-factor/correlated batch detection (`85.2%` `G5` miss rate). |
+| **2** | **`C1`: Multi-Factor / Block / Nonlinear Batch Deconfounding (`NACC_C1_MultiBatch`)** | **Partially Addressed** | `4.0` | `4.0` | `4.0` | `4.5` | **`4.13`** | **`partially_supported`** — Eliminates unseen synthetic multi-factor (`0.051->0.998`) and block (`0.001->1.000`) batch confounding with `0%/6.7%` clean false triggers; still misses subtle correlated batch/subtype variance in real `bladderbatch` (`0.308`), pointing to representation-level invariant alignment as next frontier. |
+| **3** | **`C4`: Frequentist Coverage Calibration for `G7` (`Refit_Percentile` / `BCa`)** | **Partially Addressed (as searched)** | `4.0` | `4.5` | `4.0` | `4.5` | **`4.25`** *(audited)* | **Audit `supported` / Fixed-Fit `not_supported` / Refit-Pct `supported`** — Exposed critical under-coverage (`62.8%`) of descriptive `G7` and verified `Refit_Percentile` (`95.6%`); remaining computational bottleneck is `O(B)` refit cost for heavy metaheuristic wrappers. |
+| **4** | **`C2`: Label-Free `K` Estimation in NACC (`NACC_EstK`)** | **Already Addressed (general) / Partially (NACC)** | `2.0` | `4.0` | `4.0` | `3.5` | **`3.38`** | **`partially_supported`** — Preserves held-out partition quality (`0.211->0.220` ARI, `0.295` NMI), yet exact `K` recovery (`26.1%` combined) trails Silhouette (`47.8%`) and Eigengap (`43.5%`). Future work: integrate `M3C`/`CARVE` (`arXiv:2606.00327`) resampling nulls directly. |
+| **5** | **`C3`: Scaling `O(n^2)` Co-Association (`NACC_Scalable`, `G2` integration)** | **Already Addressed (`G2`)** | `1.5` | `5.0` | `5.0` | `4.0` | **`3.88`** *(engineering)* | **`supported`** *(engineering integration only)* — Linear memory & runtime scaling up to `n = 20,000` (`14.18s`, `1.51 GB`, `ARI = 1.000`) with `-0.0093` ARI diff vs exact (`p = 0.8125`). Closed for engineering; zero novelty claim. |
+
+---
+
+## Remaining Unresolved Frontiers After Master Prompt 2
+1. **Correlated / Subtle Multi-Batch Omics Without Batch Labels (`bladderbatch`):** Spectral gap rules cannot separate batch factors that share top variance eigenspaces with genuine tumor subtypes; semi-supervised/graph-invariant contrastive alignment or known control-gene anchors remain necessary.
+2. **Metaheuristic Overfitting in Low-SNR Binary Transcriptomics (`A1–A4`):** `KMeans`-driven `F(W)` (`GA/PSO`) consistently underperformed clean `Spectral`, `GMM3WD`, and pure quantile `NACC_V6_filter` on held-out binary microarrays (`dlbcl, gli, ovarian, prostate`). Replacing `KMeans` wrapper fitness with perturbation-calibrated non-parametric objectives is a primary open problem.
+3. **High-Dimensional Omics `K` Recovery (`C2`):** Even the best tested estimator (`Silhouette`) recovered exact `K` on fewer than half (`47.8%`) of the 23 datasets; `K = 2` vs. multi-subtype ambiguity in real cancer arrays remains open.
+4. **Fast Calibrated Coverage (`C4`):** Making full refit-percentile intervals (`95.6%` coverage) computationally cheap enough for metaheuristic consensus pipelines (`<5s` instead of `O(B)` refits) via influence functions or split/subbagged conformal estimators remains open.

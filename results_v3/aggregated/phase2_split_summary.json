@@ -1,0 +1,64 @@
+{
+  "dev8_v3_oracle_means": {
+    "sc3_bulk": 0.3295,
+    "gmm": 0.2879,
+    "spectral": 0.2797,
+    "safe_hc": 0.2752,
+    "kmeans": 0.269,
+    "monti_cc": 0.2677,
+    "agglomerative": 0.2414,
+    "cohirf": 0.1683,
+    "hdbscan": 0.0457
+  },
+  "mp2_15_v3_oracle_means": {
+    "sc3_bulk": 0.2925,
+    "safe_hc": 0.2685,
+    "spectral": 0.2637,
+    "agglomerative": 0.2498,
+    "gmm": 0.2226,
+    "monti_cc": 0.1968,
+    "kmeans": 0.1808,
+    "cohirf": 0.1105,
+    "hdbscan": 0.0783
+  },
+  "all23_v3_oracle_means": {
+    "sc3_bulk": 0.3054,
+    "safe_hc": 0.2708,
+    "spectral": 0.2693,
+    "agglomerative": 0.2469,
+    "gmm": 0.2453,
+    "monti_cc": 0.2215,
+    "kmeans": 0.2115,
+    "cohirf": 0.1306,
+    "hdbscan": 0.067
+  },
+  "all23_v3_estk_means": {
+    "spectral": 0.2764,
+    "safe_hc": 0.2578,
+    "agglomerative": 0.2305,
+    "kmeans": 0.2272,
+    "monti_cc": 0.214,
+    "gmm": 0.2002,
+    "sc3_bulk": 0.1938,
+    "cohirf": 0.1646,
+    "hdbscan": 0.067
+  },
+  "all23_v2_nacc_means": {
+    "NACC_V2": 0.2234,
+    "NACC_V3_hybrid": 0.2552,
+    "NACC_V4_hybrid": 0.2547,
+    "NACC_V6_hybrid": 0.2686,
+    "NACC_V6_filter": 0.2711
+  },
+  "all23_estk_k_found_means": {
+    "agglomerative": 2.913,
+    "cohirf": 2.722,
+    "gmm": 5.913,
+    "hdbscan": 1.783,
+    "kmeans": 2.643,
+    "monti_cc": 3.017,
+    "safe_hc": 5.443,
+    "sc3_bulk": 9.652,
+    "spectral": 3.304
+  }
+}

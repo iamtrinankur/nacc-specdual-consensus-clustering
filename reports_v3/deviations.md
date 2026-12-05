@@ -1,0 +1,6 @@
+# Master Prompt 3 Deviations & Fallbacks Log (`reports_v3/deviations.md`)
+
+| Date | Phase | Item | Issue / Blocker | Documented Fallback / Resolution |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-04 | Environment (All) | Pytest global plugin & OpenMP oversubscription | Same Windows host policy as Master Prompts 1–2: global `langsmith` pytest11 plugin fails on `uuid_utils` unless `PYTEST_DISABLE_PLUGIN_AUTOLOAD=1`, and multi-worker multiprocessing requires `OMP_NUM_THREADS=1`, `MKL_NUM_THREADS=1`, `OPENBLAS_NUM_THREADS=1`, `NUMEXPR_NUM_THREADS=1`. | Set `PYTEST_DISABLE_PLUGIN_AUTOLOAD=1` for pytest and pinned single-thread BLAS variables in all parallel scripts (`experiments_v3/*.py`). |
+| 2026-12-04 | Phase 1 (`baselines_v3.py`) | Absent external Python/R libraries (`cohirf`, R `SC3`, R `SAFEclustering`) | `cohirf`, `hdbscan` (standalone PyPI), `scikit_posthocs`, `statsmodels`, and R Bioconductor packages are not installed (`pip.exe` blocked by Windows policy); however `sklearn 1.9.0` includes official `sklearn.cluster.HDBSCAN`. | Used official `sklearn.cluster.HDBSCAN` (`copy=True`), and wrote faithful documented NumPy/SciPy/sklearn implementations of `sc3_bulk`, `safe_hc`, `monti_cc`, and `cohirf` (`arXiv:2502.00380`) in `src/newalgo/baselines_v3.py` and `docs_v3/baseline_cards.md`. |

@@ -1,0 +1,11 @@
+# NACC Research Project Progress
+
+- [x] **Phase 1: Source Document Analysis** — Completed (`docs/nacc_spec.md`, `reports/phase1_report.md`)
+- [x] **Phase 2: Literature Collection** — Completed (`literature/papers.csv` [54 verified papers], `literature/review.md`, `literature/bibliography.bib`, `reports/phase2_report.md`)
+- [x] **Phase 3: Datasets & Self-Check** — Completed & re-run verified from scratch (`data/datasets.csv`, `data/README.md`, `data/download_and_prepare.py`, `data/synthetic.py`, `data/loader.py`, `reports/phase3_report.md`)
+- [x] **Phase 4: Method Implementations & Unit Tests** — Completed (`src/nacc/`, `src/baselines/`, 32/32 pytest tests passed, `reports/phase4_report.md`)
+- [x] **Phase 5: Experiments & Evaluation** — Completed (`1,840` benchmark runs, `3,456` robustness runs, `8` fingerprints, `5` figures, [phase5_report.md](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/reports/phase5_report.md))
+- [x] **Phase 6: Comparative Analysis** — Completed ([comparative_analysis.md](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/reports/comparative_analysis.md), [phase6_report.md](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/reports/phase6_report.md))
+- [x] **Phase 7: Research-Gap Discovery & Verification** — Completed ([candidates.md](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/gaps/candidates.md), [verification_log.md](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/gaps/verification_log.md), [ranking.md](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/gaps/ranking.md), [phase7_report.md](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/reports/phase7_report.md))
+- [x] **Phase 8: Shortlisted Gap Implementation & Validation** — Completed ([improvements_ledger.csv](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/reports/improvements_ledger.csv), [phase8_report.md](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/reports/phase8_report.md))
+- [x] **Phase 9: Repository Finalization & Final Report** — Completed ([README.md](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/README.md), [final_report.md](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/reports/final_report.md), [phase9_report.md](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/reports/phase9_report.md))

@@ -1,0 +1,95 @@
+{
+  "diag1_feature_recovery_synth_sparse": {
+    "DIVI_2026": {
+      "ari": -0.007170309716512703,
+      "top30_true_recall": 0.0,
+      "mean_w_informative": 0.4578736272846194,
+      "mean_w_noise": 0.6050958119805807,
+      "signal_to_noise_weight_ratio": 0.7566960772475383
+    },
+    "NACC_V6_hybrid": {
+      "ari": 0.0670219107642602,
+      "top30_true_recall": 0.3,
+      "mean_w_informative": 0.4166609880643905,
+      "mean_w_noise": 0.4050087729343341,
+      "signal_to_noise_weight_ratio": 1.028770278346404
+    },
+    "NACC_V6_ga": {
+      "ari": 0.0670219107642602,
+      "top30_true_recall": 0.3,
+      "mean_w_informative": 0.4166609880643905,
+      "mean_w_noise": 0.4050087729343341,
+      "signal_to_noise_weight_ratio": 1.028770278346404
+    },
+    "NACC_V6_pso": {
+      "ari": 0.053521668287347675,
+      "top30_true_recall": 0.16666666666666666,
+      "mean_w_informative": 0.41555516098102735,
+      "mean_w_noise": 0.4001029666052705,
+      "signal_to_noise_weight_ratio": 1.0386205443735226
+    },
+    "NACC_V6_filter": {
+      "ari": 0.0670219107642602,
+      "top30_true_recall": 0.3,
+      "mean_w_informative": 0.4182123025457701,
+      "mean_w_noise": 0.4065350030248821,
+      "signal_to_noise_weight_ratio": 1.028723970713472
+    }
+  },
+  "diag2_batch_confounding_synth_batch": {
+    "KMeans": {
+      "ari_true_class": 0.16162308126101937,
+      "ari_batch_nuisance": 0.7850492640940567
+    },
+    "StdConsensus_EAC": {
+      "ari_true_class": 0.16162308126101937,
+      "ari_batch_nuisance": 0.7850492640940567
+    },
+    "Lit_SDGCA_2024": {
+      "ari_true_class": 0.16162308126101937,
+      "ari_batch_nuisance": 0.7850492640940567
+    },
+    "Lit_DIVI_2026": {
+      "ari_true_class": 0.19635361324398384,
+      "ari_batch_nuisance": 0.7410415751239868
+    },
+    "Lit_GMM3WD_2026": {
+      "ari_true_class": 0.16162308126101937,
+      "ari_batch_nuisance": 0.7850492640940567
+    },
+    "NACC_V2": {
+      "ari_true_class": 0.16162308126101937,
+      "ari_batch_nuisance": 0.7850492640940567
+    },
+    "NACC_V6_hybrid": {
+      "ari_true_class": 0.16162308126101937,
+      "ari_batch_nuisance": 0.7850492640940567
+    }
+  },
+  "diag3_core_halo_synth_hetero": {
+    "ari": 0.8914469412889594,
+    "per_true_class": {
+      "true_class_0": {
+        "mean_sample_stability": 0.661951286443431,
+        "std_sample_stability": 0.09999582041643372,
+        "core_frac": 0.1,
+        "halo_frac": 0.8571428571428571,
+        "uncertain_frac": 0.04285714285714286
+      },
+      "true_class_1": {
+        "mean_sample_stability": 0.7064739738902288,
+        "std_sample_stability": 0.09368709669047216,
+        "core_frac": 0.17142857142857143,
+        "halo_frac": 0.8142857142857143,
+        "uncertain_frac": 0.014285714285714285
+      },
+      "true_class_2": {
+        "mean_sample_stability": 0.6928209271365433,
+        "std_sample_stability": 0.12897328738580932,
+        "core_frac": 0.24285714285714285,
+        "halo_frac": 0.6428571428571429,
+        "uncertain_frac": 0.11428571428571428
+      }
+    }
+  }
+}

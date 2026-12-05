@@ -1,0 +1,5 @@
+# Preserve exact LF bytes on source/data/markdown files so SHA-256 hash-lock tests match cross-platform
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.pdf binary
+*.png binary

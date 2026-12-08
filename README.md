@@ -6,25 +6,27 @@ A full end-to-end research implementation, literature benchmark, perturbation-ro
 
 ## 1. Repository Layout
 
-- [configs/benchmark.yaml](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/configs/benchmark.yaml): Reproducible benchmark seeds (`42..51`), NACC defaults, and perturbation grids.
-- [data/](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/data/README.md): Ingestion & standardization for 5 public biomedical datasets (`wdbc`, `leukemia`, `colon`, `srbct`, `lung`) and 3 controlled synthetic cohorts (`synth_sparse_highdim`, `synth_batch_shift`, `synth_hetero_reliability`).
-- [src/base.py](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/src/base.py): Unified `ClusteringMethod` interface (`fit`, `predict_labels`, `get_reliability`).
-- [src/nacc/](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/src/nacc/pipeline.py): NACC components (`perturbations`, `base_clustering`, `feature_opt`, `stability`, `consensus`, `reliability`, `validation`, `pipeline`) supporting `V1`–`V6` and `hybrid`/`ga`/`pso`/`filter`.
-- [src/baselines/](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/src/baselines/classical.py): 7 classical methods (`KMeans`, `Hierarchical_Ward`, `Spectral`, `GMM`, `StdConsensus_EAC`, `Ensemble_CSPA`, `Ensemble_MCLA`) + 7 Phase 2 literature baselines (`Lit_LWEC_2018`, `Lit_SDGCA_2024`, `Lit_GPEC_2025`, `Lit_SCMax_2025`, `Lit_DIVI_2026`, `Lit_GMM3WD_2026`, `Lit_SPEC_2026`).
-- [src/improvements/](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/src/improvements/__init__.py): Phase 8 gap-driven extensions (`NACC_G6_Pareto`, `NACC_G5_BatchDeconfound`, `NACC_G4_AdaptiveOutlier`, `NACC_G7_BootstrapFP`).
-- [experiments/](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/experiments/run_benchmarks.py): Benchmark, robustness, diagnostic, gap-validation, integrity-check, figure, and table runners.
-- [literature/](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/literature/review.md): `74` verified papers (`61` from Phases 2–7 + `13` from Part C; `papers.csv`, `bibliography.bib`, `review.md`).
-- [gaps/](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/gaps/ranking.md): Verified gap candidates (`candidates.md`), external search log (`verification_log.md`), and weighted ranking (`ranking.md`).
-- [docs/](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/docs/nacc_spec.md): Specification & design decisions `D1`–`D13` (`nacc_spec.md`), `dataset_cards.md`, `method_cards.md`, `module_guide.md`, `implementation_plan.md`, `limitations.md`.
-- [results/](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/results/tables/overall_method_ranks.csv) & [reports/](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/reports/final_report.md): Complete raw CSV/JSON artifacts, publication figures, phase reports (`phase1_report.md`–`phase9_report.md`), and unified [final_report.md](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/reports/final_report.md) (including Appendices B–D & Revised Final Conclusion).
+- [`configs/benchmark.yaml`](configs/benchmark.yaml): Reproducible benchmark seeds (`42..51`), NACC defaults, and perturbation grids.
+- [`data/`](data/README.md): Ingestion & standardization for 5 public biomedical datasets (`wdbc`, `leukemia`, `colon`, `srbct`, `lung`) and 3 controlled synthetic cohorts (`synth_sparse_highdim`, `synth_batch_shift`, `synth_hetero_reliability`).
+- [`src/base.py`](src/base.py): Unified `ClusteringMethod` interface (`fit`, `predict_labels`, `get_reliability`).
+- [`src/nacc/`](src/nacc/pipeline.py): NACC components (`perturbations`, `base_clustering`, `feature_opt`, `stability`, `consensus`, `reliability`, `validation`, `pipeline`) supporting `V1`–`V6` and `hybrid`/`ga`/`pso`/`filter`.
+- [`src/newalgo/`](src/newalgo/specdual_ec.py): SHA-256 frozen `SpecDualEC` implementation (`specdual_ec.py`) and 9 standardized baselines (`baselines_v3.py`).
+- [`src/baselines/`](src/baselines/classical.py): 7 classical methods (`KMeans`, `Hierarchical_Ward`, `Spectral`, `GMM`, `StdConsensus_EAC`, `Ensemble_CSPA`, `Ensemble_MCLA`) + 7 Phase 2 literature baselines (`Lit_LWEC_2018`, `Lit_SDGCA_2024`, `Lit_GPEC_2025`, `Lit_SCMax_2025`, `Lit_DIVI_2026`, `Lit_GMM3WD_2026`, `Lit_SPEC_2026`).
+- [`src/improvements/`](src/improvements/__init__.py): Phase 8 gap-driven extensions (`NACC_G6_Pareto`, `NACC_G5_BatchDeconfound`, `NACC_G4_AdaptiveOutlier`, `NACC_G7_BootstrapFP`).
+- [`experiments/`](experiments/run_benchmarks.py): MP1 benchmark/diagnostic runners plus 60-dataset external benchmark & reporting suite (`run_external_60ds.py`, `make_external_60ds_report.py`, `export_external_60ds_pdf.py`).
+- [`literature/`](literature/review.md): `74` verified papers (`61` from Phases 2–7 + `13` from Part C; `papers.csv`, `bibliography.bib`, `review.md`).
+- [`gaps/`](gaps/ranking.md): Verified gap candidates (`candidates.md`), external search log (`verification_log.md`), and weighted ranking (`ranking.md`).
+- [`docs/`](docs/nacc_spec.md): Specification & design decisions `D1`–`D13` (`nacc_spec.md`), `dataset_cards.md`, `method_cards.md`, `module_guide.md`, [`external_60ds_benchmark.md`](docs/external_60ds_benchmark.md), `implementation_plan.md`, `limitations.md`.
+- [`results/`](results/tables/overall_method_ranks.csv) & [`reports/`](reports/final_report.md): MP1 artifacts, phase reports, unified `final_report.md`, plus 60-dataset external benchmark outputs (`results/external_60ds_*`, `results/figures_60ds/`, [`reports/external_60ds_technical_briefing.pdf`](reports/external_60ds_technical_briefing.pdf)).
 - `data_v2/`, `src/extensions_v2/`, `experiments_v2/`, `results_v2/`, `reports_v2/`, `gaps_v2/`: Held-out & Open-Gap (`v2`) extensions detailed in Section 4 below.
+- `data_v3/`, `experiments_v3/`, `results_v3/`, `reports_v3/`, `gaps_v3/`, `docs_v3/`: Prospective 19-cohort `SpecDual-EC` (`v3`) validation detailed in Section 5 below.
 
 ---
 
 ## 2. Quickstart & Reproduction
 
 ```powershell
-# 1. Verify tests (49 tests; disable third-party pytest autoload on restricted Windows hosts)
+# 1. Verify tests (60 tests; disable third-party pytest autoload on restricted Windows hosts)
 $env:PYTEST_DISABLE_PLUGIN_AUTOLOAD="1"; python -m pytest tests/ -q
 
 # 2. Download & prepare datasets (optional: processed files already built cleanly)
@@ -34,7 +36,7 @@ python data/download_and_prepare.py
 powershell -ExecutionPolicy Bypass -File scripts/reproduce_all.ps1
 ```
 
-Python `3.11.0`, `numpy 2.4.6`, `scipy 1.17.1`, `pandas 3.0.1`, `scikit-learn 1.9.0`, `matplotlib 3.11.2`, `pyyaml 6.0.3`, `pyarrow 20.0.0`, `certifi 2026.06.17`, and `pytest 9.1.1` are pinned in [requirements.txt](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/requirements.txt), [environment.yml](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/environment.yml), and [Dockerfile](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/Dockerfile). See [reports/deviations.md](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/reports/deviations.md) and [reports_v2/deviations.md](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/reports_v2/deviations.md) for Windows fallback notes.
+Python `3.11.0`, `numpy 2.4.6`, `scipy 1.17.1`, `pandas 3.0.1`, `scikit-learn 1.9.0`, `matplotlib 3.11.2`, `pyyaml 6.0.3`, `pyarrow 20.0.0`, `certifi 2026.06.17`, and `pytest 9.1.1` are pinned in [requirements.txt](requirements.txt), [environment.yml](environment.yml), and [Dockerfile](Dockerfile). See [reports/deviations.md](reports/deviations.md) and [reports_v2/deviations.md](reports_v2/deviations.md) for Windows fallback notes.
 
 ---
 
@@ -44,9 +46,9 @@ Python `3.11.0`, `numpy 2.4.6`, `scipy 1.17.1`, `pandas 3.0.1`, `scikit-learn 1.
 - **Perturbation Curves (`3,456` dev + `3,456` held-out runs):** `NACC_V6_hybrid` led overall robustness AUC on dev (`0.2899` vs `Lit_GMM3WD_2026` `0.2663`) while exposing **outlier isolation collapse (`0.1128` AUC)** and the **Stability–Confounding Paradox** (`mean_stability` rises `0.748 -> 0.878` as ARI collapses under structured confounding). On the `6`-dataset held-out perturbation suite, `Lit_GMM3WD_2026` (`0.1856` AUC), `StdConsensus_EAC` (`0.1747`), and `Lit_SDGCA_2024` (`0.1716`) outperformed `NACC_V6_hybrid` (`0.1511`).
 - **Gap Extensions (`NACC_G4`, `NACC_G5`, `NACC_G6`, `NACC_G7`):**
   - `NACC_G7_BootstrapFP` (**supported strictly as a descriptive within-sample CI**) adds 200-replicate paired bootstrap 95% CIs (`mean width = 0.1016` dev; disjoint in `4/5` dev and `6/6` held-out cohorts), **not** frequentist population CIs (`62.8%` MC coverage in `C4`, vs `95.6%` for `Refit_Percentile`).
-  - `NACC_G6_Pareto`, `NACC_G5_BatchDeconfound`, and `NACC_G4_AdaptiveOutlier` (**partially supported**) resolve their target synthetic modes (`synth_sparse_highdim`: `0.066 -> 1.000`; `synth_batch_shift`: `0.160 -> 1.000`, `p_run = 0.0394`; `outliers` stress: `0.042 -> 0.375`, $p = 3.13 \times 10^{-12}$) with documented clean/multi-factor trade-offs ([improvements_ledger_v2.csv](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/reports_v2/improvements_ledger_v2.csv)).
+  - `NACC_G6_Pareto`, `NACC_G5_BatchDeconfound`, and `NACC_G4_AdaptiveOutlier` (**partially supported**) resolve their target synthetic modes (`synth_sparse_highdim`: `0.066 -> 1.000`; `synth_batch_shift`: `0.160 -> 1.000`, `p_run = 0.0394`; `outliers` stress: `0.042 -> 0.375`, $p = 3.13 \times 10^{-12}$) with documented clean/multi-factor trade-offs ([improvements_ledger_v2.csv](reports_v2/improvements_ledger_v2.csv)).
 
-See [reports/final_report.md](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/reports/final_report.md) and [CITATION.cff](file:///c:/Users/trina/Downloads/FINAL%20YEAR%20PROJECT/CITATION.cff).
+See [reports/final_report.md](reports/final_report.md) and [CITATION.cff](CITATION.cff).
 
 
 ---
@@ -106,4 +108,27 @@ All prior MP1 & MP2 assets remain untouched. Master Prompt 3 outputs reside clea
 # Quick hash-lock, unit test, and full MP1/MP2/MP3 integrity verification
 $env:OMP_NUM_THREADS="1"; $env:PYTEST_DISABLE_PLUGIN_AUTOLOAD="1"
 python -u experiments_v3/run_all.py --quick
+```
+
+---
+
+## 6. External 60-Dataset Benchmark & $O(n)$ Landmark Validation
+
+Evaluated without silent skipping across all **`60` datasets** (`47` real cohorts: `30` High-D Omics $p > n$, `12` Clinical/UCI Tabular, `5` Large-$N \ge 10\text{k}$; plus `13` synthetic cohorts) under strict unlabeled preprocessing and post-hoc ARI/NMI evaluation ([docs/external_60ds_benchmark.md](docs/external_60ds_benchmark.md)).
+
+- **Exact vs. Landmark Protocol (`5,190` logged runs):**
+  - All **`54` cohorts with $n \le 3{,}000$** ran the **exact unmodified algorithms** (`used_landmark_wrapper=False`).
+  - Strictly when **$n > 3{,}000$** (`6` cohorts: `thyroid_ann`, `har`, `dry_bean`, `cifar10`, `covertype`, `unsw_nb15`), quadratic $O(n^2)/O(n^3)$ methods activated a seed-matched uniform Landmark wrapper ($m = 1{,}500$ landmarks, chunked nearest-centroid assignment, `258` runs with `used_landmark_wrapper=True`), keeping `src/newalgo/specdual_ec.py` SHA-256 unchanged while native $O(n)$ methods (`kmeans`, `gmm`, `cohirf`, `hdbscan`) ran on full $N$.
+  - **Completion Counts (`status == 'ok'`):** **`60/60` (`173/173` runs)** for **`16/17` methods under `fixed_k`** and **`11/13` methods under `unknown_k`** (`0` `memory_limit`, `0` `error`, `174` `hdbscan` `all_noise`, `14` `timeout` on $\ge 60\text{k}$ `hdbscan` / `2.28M`-row `gmm unknown_k`).
+- **Headline Cross-Cohort Results (ITC Scoring):**
+  - **Overall Ranking:** Friedman omnibus rejects equal performance in `fixed_k` ($\chi^2 = 118.24, p = 1.20\times 10^{-17}$) and `unknown_k` ($\chi^2 = 168.67, p = 8.92\times 10^{-30}$). Under `unknown_k`, `specdual_ec` achieves the highest cross-cohort Mean ARI (**`0.4298`**, `#2` rank `4.98` behind `specdual_uniform` at `4.81` / `0.4239`), ranks **`#1` on High-D Omics (`0.3785` ARI, rank `4.77`)**, beats `6/12` baselines at $p_{\text{Holm}} < 0.05$, and runs in **`1.16s` median time** (`fixed_k`, `5.5x` faster than `NACC_V6_hybrid`).
+- **Artifacts & Reproduction:**
+  - Protocol Specification: [`docs/external_60ds_benchmark.md`](docs/external_60ds_benchmark.md)
+  - Markdown Comparison & Wilcoxon-Holm Tables: [`results/external_60ds_comparison.md`](results/external_60ds_comparison.md)
+  - 5-Page Technical Briefing PDF: [`reports/external_60ds_technical_briefing.pdf`](reports/external_60ds_technical_briefing.pdf)
+
+```powershell
+# Regenerate comparison markdown & 5-page PDF briefing from logged runs
+python -u experiments/make_external_60ds_report.py
+python -u experiments/export_external_60ds_pdf.py
 ```

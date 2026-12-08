@@ -18,9 +18,15 @@ data_v2/processed/
 data_v3/raw/
 data_v3/processed/
 
+# External 60-dataset suite archive & extracted parquet data (~1.9 GB local only)
+DMSC_GLS_Datasets.zip
+external_datasets/
+
 # Personal/local scratch notes & OS artifacts
 NACC_Recent_Research_Papers_2025_2026.pdf/
+*.pre_upgrade_bak
 *.tmp
 *.bak
+*.log
 .DS_Store
 Thumbs.db

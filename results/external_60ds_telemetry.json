@@ -1,0 +1,23 @@
+{
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.0",
+  "cpu_physical_cores": 14,
+  "cpu_logical_cores": 20,
+  "cpu_util_percent": 9.2,
+  "ram_total_gb": 15.636,
+  "ram_available_gb": 6.359,
+  "ram_used_percent": 59.3,
+  "cpu_temperature": "unavailable (psutil.sensors_temperatures unsupported on Windows; ACPI ThermalZone inaccessible without elevation; Win32_TemperatureProbe empty)",
+  "gpu_telemetry": "NVIDIA GeForce RTX 4060 Laptop GPU, 55, 8188 MiB, 6760 MiB",
+  "blas_threads": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "workers_normal": 3,
+  "workers_large_n": 1,
+  "landmark_threshold_n": 3000,
+  "landmark_m": 1500,
+  "silhouette_subsample_n": 2000
+}
